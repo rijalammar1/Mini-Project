@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/output.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Menu - Coffee Shop</title>
+  </head>
+  <script src="nav.js"></script>
+  <body class="bg-cream">
+    <!-- NAVIGATION -->
+    <nav
+      class="bg-cream flex flex-wrap items-center justify-between gap-y-3 px-6 py-3 md:px-10 md:py-4"
+    >
+      <div class="leading-none">
+        <img
+          src="img/logo.png"
+          alt="Coffee Shop Logo"
+          class="h-14 w-auto object-contain md:h-16"
+        />
+      </div>
+      <ul
+        id="nav-links"
+        class="m-0 hidden list-none gap-6 p-0 text-sm font-medium text-gray-700 md:flex lg:gap-8"
+      >
+        <li>
+          <a
+            href="index.html"
+            class="nav-link transition-colors hover:text-teal-700"
+            >Home</a
+          >
+        </li>
+        <li>
+          <a
+            href="menu.html"
+            class="nav-link font-semibold text-teal-700 underline decoration-teal-700 decoration-2 underline-offset-4"
+            >Menu</a
+          >
+        </li>
+        <li>
+          <a href="#" class="nav-link transition-colors hover:text-teal-700"
+            >About Us</a
+          >
+        </li>
+        <li>
+          <a href="#" class="nav-link transition-colors hover:text-teal-700"
+            >Contact Us</a
+          >
+        </li>
+      </ul>
+      <button
+        class="rounded-full bg-teal-900 px-5 py-2 text-sm font-semibold text-white transition hover:bg-teal-800 md:px-7 md:py-2.5"
+      >
+        Order Now
+      </button>
+    </nav>
+
+    <!-- MENU SECTION -->
+    <section class="px-6 py-12 lg:px-16 lg:py-16">
+      <!-- Heading -->
+      <div class="mb-8 text-center">
+        <h2
+          class="heading-font text-[36px] leading-[1.15] text-teal-950 lg:text-[48px]"
+        >
+          Savor The Art And Science Of Coffee<br />In Every Cup We Serve
+        </h2>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="mb-10 flex flex-wrap justify-center gap-3">
+        <button
+          class="rounded-full bg-teal-900 px-5 py-2 text-sm font-semibold text-white"
+        >
+          All
+        </button>
+        <button
+          class="rounded-full border border-gray-300 bg-white px-5 py-2 text-sm font-semibold text-gray-700 transition hover:border-teal-900 hover:bg-teal-900 hover:text-white"
+        >
+          Coffee
+        </button>
+        <button
+          class="rounded-full border border-gray-300 bg-white px-5 py-2 text-sm font-semibold text-gray-700 transition hover:border-teal-900 hover:bg-teal-900 hover:text-white"
+        >
+          Breakfast & Snacks
+        </button>
+      </div>
+
+      <!-- Menu Grid -->
+      <div
+        class="mx-auto grid max-w-7xl grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4"
+      >
+        <!-- Card 1: Espresso -->
+        <div class="max-w-sm overflow-hidden rounded-2xl bg-white shadow-sm">
+          <img
+            src="img/kopi susu.jpg"
+            alt="Espresso"
+            class="w-full object-cover"
+          />
+          <div class="p-4">
+            <p class="mb-1 text-sm font-bold text-teal-950">
+              Kopi Susu Mantap Jaya
+            </p>
+            <p class="mb-4 text-xs leading-relaxed text-gray-400">
+              Bold yet creamy iced coffee with shots of espresso
+            </p>
+            <div class="flex items-center justify-between">
+              <p class="text-sm font-bold text-teal-950">Price: Rp.27.727</p>
+              <button
+                class="rounded-full border border-gray-300 px-4 py-1.5 text-xs font-semibold text-teal-950 transition hover:border-teal-900 hover:bg-teal-900 hover:text-white"
+              >
+                Buy Now
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Card 1: Espresso -->
+        <div class="max-w-sm overflow-hidden rounded-2xl bg-white shadow-sm">
+          <img
+            src="img/kopi susu.jpg"
+            alt="Espresso"
+            class="w-full object-cover"
+          />
+          <div class="p-4">
+            <p class="mb-1 text-sm font-bold text-teal-950">
+              Kopi Susu Mantap Jaya
+            </p>
+            <p class="mb-4 text-xs leading-relaxed text-gray-400">
+              Bold yet creamy iced coffee with shots of espresso
+            </p>
+            <div class="flex items-center justify-between">
+              <p class="text-sm font-bold text-teal-950">Price: Rp.27.727</p>
+              <button
+                class="rounded-full border border-gray-300 px-4 py-1.5 text-xs font-semibold text-teal-950 transition hover:border-teal-900 hover:bg-teal-900 hover:text-white"
+              >
+                Buy Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Cappuccino -->
+        <div class="max-w-sm overflow-hidden rounded-2xl bg-white shadow-sm">
+          <img
+            src="img/kopi susu.jpg"
+            alt="Espresso"
+            class="w-full object-cover"
+          />
+          <div class="p-4">
+            <p class="mb-1 text-sm font-bold text-teal-950">
+              Kopi Susu Mantap Jaya
+            </p>
+            <p class="mb-4 text-xs leading-relaxed text-gray-400">
+              Bold yet creamy iced coffee with shots of espresso
+            </p>
+            <div class="flex items-center justify-between">
+              <p class="text-sm font-bold text-teal-950">Price: Rp.27.727</p>
+              <button
+                class="rounded-full border border-gray-300 px-4 py-1.5 text-xs font-semibold text-teal-950 transition hover:border-teal-900 hover:bg-teal-900 hover:text-white"
+              >
+                Buy Now
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Card 4: Latte -->
+        <div class="max-w-sm overflow-hidden rounded-2xl bg-white shadow-sm">
+          <img
+            src="img/kopi susu.jpg"
+            alt="Espresso"
+            class="w-full object-cover"
+          />
+          <div class="p-4">
+            <p class="mb-1 text-sm font-bold text-teal-950">
+              Kopi Susu Mantap Jaya
+            </p>
+            <p class="mb-4 text-xs leading-relaxed text-gray-400">
+              Bold yet creamy iced coffee with shots of espresso
+            </p>
+            <div class="flex items-center justify-between">
+              <p class="text-sm font-bold text-teal-950">Price: Rp.27.727</p>
+              <button
+                class="rounded-full border border-gray-300 px-4 py-1.5 text-xs font-semibold text-teal-950 transition hover:border-teal-900 hover:bg-teal-900 hover:text-white"
+              >
+                Buy Now
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Makanan -->
+        <!-- Card 5: Makanan  -->
+        <div class="max-w-sm overflow-hidden rounded-2xl bg-white shadow-sm">
+          <img src="img/pizza.jpg" alt="Mocha" class="w-full object-cover" />
+          <div class="p-4">
+            <p class="mb-1 text-sm font-bold text-teal-950">Quarto Formaggi</p>
+            <p class="mb-4 text-xs leading-relaxed text-gray-400">
+              A well harmonized of mozzarella,parmesan,cheddar,and mascarpone
+              with a drizzle of honey.
+            </p>
+            <div class="flex items-center justify-between">
+              <p class="text-sm font-bold text-teal-950">Price: Rp.55.364</p>
+              <button
+                class="rounded-full border border-gray-300 px-4 py-1.5 text-xs font-semibold text-teal-950 transition hover:border-teal-900 hover:bg-teal-900 hover:text-white"
+              >
+                Buy Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6: Makanan -->
+        <div class="max-w-sm overflow-hidden rounded-2xl bg-white shadow-sm">
+          <img src="img/pizza.jpg" alt="Mocha" class="w-full object-cover" />
+          <div class="p-4">
+            <p class="mb-1 text-sm font-bold text-teal-950">Quarto Formaggi</p>
+            <p class="mb-4 text-xs leading-relaxed text-gray-400">
+              A well harmonized of mozzarella,parmesan,cheddar,and mascarpone
+              with a drizzle of honey.
+            </p>
+            <div class="flex items-center justify-between">
+              <p class="text-sm font-bold text-teal-950">Price: Rp.55.364</p>
+              <button
+                class="rounded-full border border-gray-300 px-4 py-1.5 text-xs font-semibold text-teal-950 transition hover:border-teal-900 hover:bg-teal-900 hover:text-white"
+              >
+                Buy Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 7: Makanan -->
+        <div class="max-w-sm overflow-hidden rounded-2xl bg-white shadow-sm">
+          <img src="img/pizza.jpg" alt="Mocha" class="w-full object-cover" />
+          <div class="p-4">
+            <p class="mb-1 text-sm font-bold text-teal-950">Quarto Formaggi</p>
+            <p class="mb-4 text-xs leading-relaxed text-gray-400">
+              A well harmonized of mozzarella,parmesan,cheddar,and mascarpone
+              with a drizzle of honey.
+            </p>
+            <div class="flex items-center justify-between">
+              <p class="text-sm font-bold text-teal-950">Price: Rp.55.364</p>
+              <button
+                class="rounded-full border border-gray-300 px-4 py-1.5 text-xs font-semibold text-teal-950 transition hover:border-teal-900 hover:bg-teal-900 hover:text-white"
+              >
+                Buy Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 8: Makanan -->
+        <div class="max-w-sm overflow-hidden rounded-2xl bg-white shadow-sm">
+          <img src="img/pizza.jpg" alt="Mocha" class="w-full object-cover" />
+          <div class="p-4">
+            <p class="mb-1 text-sm font-bold text-teal-950">Quarto Formaggi</p>
+            <p class="mb-4 text-xs leading-relaxed text-gray-400">
+              A well harmonized of mozzarella,parmesan,cheddar,and mascarpone
+              with a drizzle of honey.
+            </p>
+            <div class="flex items-center justify-between">
+              <p class="text-sm font-bold text-teal-950">Price: Rp.55.364</p>
+              <button
+                class="rounded-full border border-gray-300 px-4 py-1.5 text-xs font-semibold text-teal-950 transition hover:border-teal-900 hover:bg-teal-900 hover:text-white"
+              >
+                Buy Now
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-white px-6 py-12 lg:px-16">
+      <div class="mb-10 flex flex-col gap-10 lg:flex-row lg:gap-12">
+        <div class="w-full shrink-0 lg:w-[25%]">
+          <img
+            src="img/logo.png"
+            alt="Coffee Shop Logo"
+            class="mb-5 h-28 w-auto object-contain"
+          />
+          <div class="flex gap-3">
+            <a
+              href="#"
+              class="rounded-full border border-gray-300 p-2 transition hover:border-teal-900"
+            >
+              <img
+                src="img/facebook.png"
+                alt="Facebook"
+                class="h-8 w-8 object-contain"
+              />
+            </a>
+            <a
+              href="#"
+              class="rounded-full border border-gray-300 p-2 transition hover:border-teal-900"
+            >
+              <img
+                src="img/social.png"
+                alt="Pinterest"
+                class="h-8 w-8 object-contain"
+              />
+            </a>
+            <a
+              href="#"
+              class="rounded-full border border-gray-300 p-2 transition hover:border-teal-900"
+            >
+              <img
+                src="img/instagram.png"
+                alt="Instagram"
+                class="h-8 w-8 object-contain"
+              />
+            </a>
+          </div>
+        </div>
+        <div class="w-full lg:w-[20%]">
+          <p class="mb-4 text-sm font-bold text-gray-900">Quick Links</p>
+          <ul class="flex flex-col gap-2.5">
+            <li>
+              <a
+                href="#"
+                class="text-sm text-gray-500 transition hover:text-teal-900"
+                >About Us</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="text-sm text-gray-500 transition hover:text-teal-900"
+                >Menu</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="text-sm text-gray-500 transition hover:text-teal-900"
+                >Category</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="text-sm text-gray-500 transition hover:text-teal-900"
+                >Contact Us</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="w-full lg:w-[25%]">
+          <p class="mb-4 text-sm font-bold text-gray-900">Opening Hour</p>
+          <p class="mb-2 text-sm text-gray-500">
+            Monday - Friday: 7:00 AM - 10:00 PM
+          </p>
+          <p class="text-sm text-gray-500">
+            Saturday - Sunday: 8:00 AM - 11:00 PM
+          </p>
+        </div>
+        <div class="w-full lg:w-[30%]">
+          <p class="mb-4 text-sm font-bold text-gray-900">Our Newsletter</p>
+          <div
+            class="flex items-center overflow-hidden rounded-full border border-gray-200"
+          >
+            <input
+              type="email"
+              placeholder="Enter your email"
+              class="flex-1 bg-white px-4 py-2.5 text-sm text-gray-600 outline-none"
+            />
+            <button
+              class="bg-teal-900 px-5 py-2.5 text-xs font-semibold whitespace-nowrap text-white transition hover:bg-teal-800"
+            >
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-gray-100"></div>
+    </footer>
+
+    <!-- BOTTOM BAR -->
+    <div
+      class="top-bar flex flex-col items-center justify-between gap-2 px-6 py-4 sm:flex-row lg:px-16"
+    >
+      <p class="text-xs text-green-200">
+        2025 Coffee Shop. All rights reserved.
+      </p>
+      <div class="flex gap-4">
+        <a href="#" class="text-xs text-green-200 transition hover:text-white"
+          >Terms and Condition</a
+        >
+        <span class="text-xs text-green-200">/</span>
+        <a href="#" class="text-xs text-green-200 transition hover:text-white"
+          >Privacy Policy</a
+        >
+      </div>
+    </div>
+  </body>
+</html>

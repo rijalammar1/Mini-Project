@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+}
+
+:root {
+  --bg-green: #004048;
+  --bg-cream: #FFFFFF;
+}
+
+.heading-font {
+  font-family: "Oswald", sans-serif;
+  letter-spacing: -1px;
+}
+
+.top-bar {
+  background-color: var(--bg-green);
+}
+
+.bg-cream {
+  background-color: var(--bg-cream);
+}
+
+.hero-section {
+  height: 600px;
+  background-color: var(--bg-green);
+}
+
+html {
+  scroll-behavior: smooth;
+}
